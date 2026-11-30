@@ -360,6 +360,7 @@ communicate | общувам, споделям | _от латинското comm
 (to) control | управлявам, надзиравам, владея | _последнит две звучат неочаквано тук в речника, но много примери могат да се преведат разбираемо с тях_
 condition | условие
 conditional [branching](https://en.wikipedia.org/wiki/Branch_(computer_science)) | условно разклоняване/разклонение
+congruence | [еднаквост](https://bg.wikipedia.org/wiki/%D0%95%D0%B4%D0%BD%D0%B0%D0%BA%D0%B2%D0%BE%D1%81%D1%82), съответствие, съгласие
 control | управление, надзор
 compatible | съвместим
 competence | умение
